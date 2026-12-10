@@ -2,6 +2,7 @@ import Adw from "gi://Adw";
 import Gdk from "gi://Gdk";
 import GObject from "gi://GObject";
 import Gtk from "gi://Gtk";
+import { gettext as _ } from "resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js";
 import { Icons } from "../lib/icons.js";
 
 import { getTemplate } from "../utils/getTemplate.js";
@@ -164,11 +165,16 @@ export const AboutPage = GObject.registerClass(
 
         private renderCredits() {
             const creditsExpander = this._creditsRow;
+            // CREDITS keeps plain strings for scripts/update-contrib.js; the roles are translated here.
+            const roles: Record<string, string> = {
+                "Original Author": _("Original Author"),
+                Contributor: _("Contributor"),
+            };
 
             CREDITS.forEach((credit) => {
                 const creditRow = new Adw.ActionRow({
                     title: credit.title,
-                    subtitle: credit.subtitle,
+                    subtitle: roles[credit.subtitle] ?? credit.subtitle,
                 });
 
                 // Add GitHub icon if username is available

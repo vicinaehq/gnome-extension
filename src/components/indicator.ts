@@ -1,6 +1,9 @@
 import type Gio from "gi://Gio";
 import St from "gi://St";
-import type { Extension } from "resource:///org/gnome/shell/extensions/extension.js";
+import {
+    gettext as _,
+    type Extension,
+} from "resource:///org/gnome/shell/extensions/extension.js";
 import * as Main from "resource:///org/gnome/shell/ui/main.js";
 import * as PanelMenu from "resource:///org/gnome/shell/ui/panelMenu.js";
 import * as PopupMenu from "resource:///org/gnome/shell/ui/popupMenu.js";
@@ -60,7 +63,7 @@ export class VicinaeIndicator {
     }
 
     private setupMenu() {
-        const settingsItem = new PopupMenu.PopupMenuItem("Settings");
+        const settingsItem = new PopupMenu.PopupMenuItem(_("Settings"));
         settingsItem.connectObject(
             "activate",
             () => {

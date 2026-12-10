@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<interface>
+<interface domain="vicinae@dagimg-dot">
   <requires lib="gtk" version="4.0"/>
   <template class="VicinaeClipboardPage" parent="AdwPreferencesPage">
-    <property name="title" translatable="true">Clipboard</property>
+    <property name="title" translatable="yes">Clipboard</property>
     <property name="icon_name">edit-copy-symbolic</property>
     <child>
       <object class="AdwPreferencesGroup" id="clipboardSettingsGroup">
-        <property name="title" translatable="true">Clipboard Settings</property>
-        <property name="description" translatable="true">Manage clipboard functionality and privacy</property>
+        <property name="title" translatable="yes">Clipboard Settings</property>
+        <property name="description" translatable="yes">Manage clipboard functionality and privacy</property>
         <child>
           <object class="AdwSwitchRow" id="enableClipboardMonitoring">
-            <property name="title" translatable="true">Enable Clipboard Monitoring</property>
-            <property name="subtitle" translatable="true">Required for Vicinae clipboard history. Disabling saves memory but prevents clipboard functionalities on Vicinae.</property>
+            <property name="title" translatable="yes">Enable Clipboard Monitoring</property>
+            <property name="subtitle" translatable="yes">Required for Vicinae clipboard history. Disabling saves memory but prevents clipboard functionalities on Vicinae.</property>
           </object>
         </child>
         <child>
           <object class="AdwExpanderRow" id="blockedAppsGroup">
-            <property name="title" translatable="true">Blocked Applications</property>
-            <property name="subtitle" translatable="true">Applications in this list will be blocked from clipboard access</property>
+            <property name="title" translatable="yes">Blocked Applications</property>
+            <property name="subtitle" translatable="yes">Applications in this list will be blocked from clipboard access</property>
             <property name="expanded">true</property>
             <child type="action">
               <object class="GtkButton" id="addWindowButton">
-                <property name="label" translatable="true">Add window</property>
+                <property name="label" translatable="yes">Add window</property>
                 <property name="css-classes">suggested-action</property>
                 <property name="valign">center</property>
               </object>
@@ -43,14 +43,14 @@
                         <property name="margin-end">12</property>
                         <child>
                           <object class="GtkLabel">
-                            <property name="label" translatable="true">&lt;b&gt;What is a Window Class?&lt;/b&gt;</property>
+                            <property name="label" translatable="yes">&lt;b&gt;What is a Window Class?&lt;/b&gt;</property>
                             <property name="use-markup">true</property>
                             <property name="halign">start</property>
                           </object>
                         </child>
                         <child>
                           <object class="GtkLabel">
-                            <property name="label" translatable="true">A window class is a unique identifier for an application.
+                            <property name="label" translatable="yes">A window class is a unique identifier for an application.
 
 &lt;b&gt;On Wayland:&lt;/b&gt; Press Alt+F2, type &lt;tt&gt;lg&lt;/tt&gt; and press Enter. Go to the "Windows" tab and look for the "wmclass" of your app.
 &lt;b&gt;On X11:&lt;/b&gt; Open a terminal and run &lt;tt&gt;xprop WM_CLASS&lt;/tt&gt;, then click on the application window.</property>
@@ -68,7 +68,7 @@
             </child>
             <child>
               <object class="AdwActionRow" id="emptyPlaceholderRow">
-                <property name="title" translatable="true">No windows blocked</property>
+                <property name="title" translatable="yes">No windows blocked</property>
                 <property name="sensitive">false</property>
               </object>
             </child>

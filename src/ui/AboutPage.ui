@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<interface>
+<interface domain="vicinae@dagimg-dot">
   <requires lib="gtk" version="4.0"/>
   <template class="VicinaeAboutPage" parent="AdwPreferencesPage">
-    <property name="title" translatable="true">About</property>
+    <property name="title" translatable="yes">About</property>
     <property name="icon-name">dialog-information-symbolic</property>
     <child>
       <object class="AdwPreferencesGroup">
@@ -56,7 +56,7 @@
                 <property name="spacing">12</property>
                 <child>
                   <object class="GtkButton" id="linkWebsite">
-                    <property name="label" translatable="true">Website</property>
+                    <property name="label" translatable="yes">Website</property>
                     <property name="halign">3</property>
                     <property name="width-request">200</property>
                     <style>
@@ -66,7 +66,7 @@
                 </child>
                 <child>
                   <object class="GtkButton" id="linkIssues">
-                    <property name="label" translatable="true">Report an Issue</property>
+                    <property name="label" translatable="yes">Report an Issue</property>
                     <property name="halign">3</property>
                     <property name="width-request">200</property>
                     <style>
@@ -85,8 +85,8 @@
       <object class="AdwPreferencesGroup">
         <child>
           <object class="AdwExpanderRow" id="creditsRow">
-            <property name="title" translatable="true">Credits</property>
-            <property name="subtitle" translatable="true">Contributors and acknowledgments</property>
+            <property name="title" translatable="yes">Credits</property>
+            <property name="subtitle" translatable="yes">Contributors and acknowledgments</property>
             <!-- Credits will be dynamically added here -->
           </object>
         </child>
@@ -97,8 +97,8 @@
       <object class="AdwPreferencesGroup">
         <child>
           <object class="AdwExpanderRow" id="legalRow">
-            <property name="title" translatable="true">Legal</property>
-            <property name="subtitle" translatable="true">License and legal information</property>
+            <property name="title" translatable="yes">Legal</property>
+            <property name="subtitle" translatable="yes">License and legal information</property>
             <child>
               <object class="GtkBox">
                 <property name="orientation">1</property>
