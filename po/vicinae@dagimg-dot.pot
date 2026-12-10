@@ -1,0 +1,168 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-22 13:34+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/components/indicator.ts:66
+msgid "Settings"
+msgstr ""
+
+#: src/prefs/AboutPage.ts:170
+msgid "Original Author"
+msgstr ""
+
+#: src/prefs/AboutPage.ts:171
+msgid "Contributor"
+msgstr ""
+
+#: src/prefs/components/blocked-app-row.ts:37
+msgid "Window Class"
+msgstr ""
+
+#: src/prefs/components/blocked-app-row.ts:43
+msgid "Remove"
+msgstr ""
+
+#: src/ui/AboutPage.ui:5
+msgid "About"
+msgstr ""
+
+#: src/ui/AboutPage.ui:59
+msgid "Website"
+msgstr ""
+
+#: src/ui/AboutPage.ui:69
+msgid "Report an Issue"
+msgstr ""
+
+#: src/ui/AboutPage.ui:88
+msgid "Credits"
+msgstr ""
+
+#: src/ui/AboutPage.ui:89
+msgid "Contributors and acknowledgments"
+msgstr ""
+
+#: src/ui/AboutPage.ui:100
+msgid "Legal"
+msgstr ""
+
+#: src/ui/AboutPage.ui:101
+msgid "License and legal information"
+msgstr ""
+
+#: src/ui/ClipboardPage.ui:5
+msgid "Clipboard"
+msgstr ""
+
+#: src/ui/ClipboardPage.ui:9
+msgid "Clipboard Settings"
+msgstr ""
+
+#: src/ui/ClipboardPage.ui:10
+msgid "Manage clipboard functionality and privacy"
+msgstr ""
+
+#: src/ui/ClipboardPage.ui:13
+msgid "Enable Clipboard Monitoring"
+msgstr ""
+
+#: src/ui/ClipboardPage.ui:14
+msgid ""
+"Required for Vicinae clipboard history. Disabling saves memory but prevents "
+"clipboard functionalities on Vicinae."
+msgstr ""
+
+#: src/ui/ClipboardPage.ui:19
+msgid "Blocked Applications"
+msgstr ""
+
+#: src/ui/ClipboardPage.ui:20
+msgid "Applications in this list will be blocked from clipboard access"
+msgstr ""
+
+#: src/ui/ClipboardPage.ui:24
+msgid "Add window"
+msgstr ""
+
+#: src/ui/ClipboardPage.ui:46
+msgid "<b>What is a Window Class?</b>"
+msgstr ""
+
+#: src/ui/ClipboardPage.ui:53
+msgid ""
+"A window class is a unique identifier for an application.\n"
+"\n"
+"<b>On Wayland:</b> Press Alt+F2, type <tt>lg</tt> and press Enter. Go to the "
+"\"Windows\" tab and look for the \"wmclass\" of your app.\n"
+"<b>On X11:</b> Open a terminal and run <tt>xprop WM_CLASS</tt>, then click "
+"on the application window."
+msgstr ""
+
+#: src/ui/ClipboardPage.ui:71
+msgid "No windows blocked"
+msgstr ""
+
+#: src/ui/GeneralPage.ui:5
+msgid "General"
+msgstr ""
+
+#: src/ui/GeneralPage.ui:9
+msgid "Interface Settings"
+msgstr ""
+
+#: src/ui/GeneralPage.ui:12
+msgid "Show Status Indicator"
+msgstr ""
+
+#: src/ui/GeneralPage.ui:13
+msgid "Display Vicinae indicator in the top bar"
+msgstr ""
+
+#: src/ui/GeneralPage.ui:20
+msgid "Launcher Management"
+msgstr ""
+
+#: src/ui/GeneralPage.ui:21
+msgid ""
+"Vicinae is asked to close when you click away or switch windows; its \"Close "
+"on focus loss\" setting decides whether it does"
+msgstr ""
+
+#: src/ui/GeneralPage.ui:24
+msgid "Application Class"
+msgstr ""
+
+#: src/ui/GeneralPage.ui:33
+msgid "Debug Settings"
+msgstr ""
+
+#: src/ui/GeneralPage.ui:36
+msgid "Logging Level"
+msgstr ""
+
+#: src/ui/GeneralPage.ui:37
+msgid "Controls verbosity of extension logging"
+msgstr ""
+
+#: src/ui/GeneralPage.ui:52
+msgid "Extension Logs Command"
+msgstr ""
+
+#: src/ui/GeneralPage.ui:58
+msgid "Copy Command"
+msgstr ""

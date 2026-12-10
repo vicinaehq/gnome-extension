@@ -1,27 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<interface>
+<interface domain="vicinae@dagimg-dot">
   <requires lib="gtk" version="4.0"/>
   <template class="VicinaeGeneralPage" parent="AdwPreferencesPage">
-    <property name="title" translatable="true">General</property>
+    <property name="title" translatable="yes">General</property>
     <property name="icon_name">preferences-system-symbolic</property>
     <child>
       <object class="AdwPreferencesGroup">
-        <property name="title" translatable="true">Interface Settings</property>
+        <property name="title" translatable="yes">Interface Settings</property>
         <child>
           <object class="AdwSwitchRow" id="showStatusIndicator">
-            <property name="title" translatable="true">Show Status Indicator</property>
-            <property name="subtitle" translatable="true">Display Vicinae indicator in the top bar</property>
+            <property name="title" translatable="yes">Show Status Indicator</property>
+            <property name="subtitle" translatable="yes">Display Vicinae indicator in the top bar</property>
           </object>
         </child>
       </object>
     </child>
     <child>
       <object class="AdwPreferencesGroup">
-        <property name="title" translatable="true">Launcher Management</property>
-        <property name="description" translatable="true">Vicinae is asked to close when you click away or switch windows; its "Close on focus loss" setting decides whether it does</property>
+        <property name="title" translatable="yes">Launcher Management</property>
+        <property name="description" translatable="yes">Vicinae is asked to close when you click away or switch windows; its "Close on focus loss" setting decides whether it does</property>
         <child>
           <object class="AdwEntryRow" id="launcherAppClass">
-            <property name="title" translatable="true">Application Class</property>
+            <property name="title" translatable="yes">Application Class</property>
             <property name="text">vicinae</property>
             <property name="show-apply-button">true</property>
           </object>
@@ -30,11 +30,11 @@
     </child>
     <child>
       <object class="AdwPreferencesGroup">
-        <property name="title" translatable="true">Debug Settings</property>
+        <property name="title" translatable="yes">Debug Settings</property>
         <child>
           <object class="AdwComboRow" id="loggingLevel">
-            <property name="title" translatable="true">Logging Level</property>
-            <property name="subtitle" translatable="true">Controls verbosity of extension logging</property>
+            <property name="title" translatable="yes">Logging Level</property>
+            <property name="subtitle" translatable="yes">Controls verbosity of extension logging</property>
             <property name="model">
               <object class="GtkStringList">
                 <items>
@@ -49,13 +49,13 @@
         </child>
         <child>
           <object class="AdwActionRow" id="journalctlRow">
-            <property name="title" translatable="true">Extension Logs Command</property>
+            <property name="title" translatable="yes">Extension Logs Command</property>
             <property name="subtitle">journalctl --user -n 50 -g &quot;Vicinae&quot;</property>
             <child>
               <object class="GtkButton" id="copyLogsCommandButton">
                 <property name="valign">3</property>
                 <property name="icon-name">edit-copy-symbolic</property>
-                <property name="tooltip-text" translatable="true">Copy Command</property>
+                <property name="tooltip-text" translatable="yes">Copy Command</property>
                 <style>
                   <class name="flat"/>
                 </style>
