@@ -2,6 +2,7 @@ import Adw from "gi://Adw";
 import GLib from "gi://GLib";
 import GObject from "gi://GObject";
 import Gtk from "gi://Gtk";
+import { gettext as _ } from "resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js";
 
 /**
  * Action row for editing a blocked-application window class in preferences.
@@ -33,13 +34,13 @@ export const BlockedAppRow = GObject.registerClass(
         constructor() {
             super();
 
-            this.set_title("Window Class");
+            this.set_title(_("Window Class"));
             this.set_show_apply_button(true);
 
             this.deleteButton = new Gtk.Button({
                 icon_name: "user-trash-symbolic",
                 valign: Gtk.Align.CENTER,
-                tooltip_text: "Remove",
+                tooltip_text: _("Remove"),
                 css_classes: ["flat"],
             });
 
