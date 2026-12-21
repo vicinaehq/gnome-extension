@@ -41,6 +41,37 @@
 4. Enable the extension in GNOME Extensions app
 5. Restart your vicinae server if it's running
 
+## Supported Languages
+
+| Language | Translation |
+| --- | --- |
+| English | Built in |
+| Spanish (Español) | [`po/es.po`](./po/es.po) |
+
+> **Note:** Don't see your language? You can add it, no coding needed. There are only about 35 short texts to translate.
+
+### Add a language
+
+You need `git`, [Bun](https://bun.sh) and `gettext` (install it with your package manager).
+
+1. Fork and clone this repository
+2. Create the file for your language, replacing `fr` with your [language code](https://www.gnu.org/software/gettext/manual/html_node/Usual-Language-Codes.html) (or a regional one like `pt_BR`):
+   ```bash
+   bun run po:new fr
+   ```
+3. Open `po/fr.po` in a text editor or [Poedit](https://poedit.net) and fill in each `msgstr`. Keep tags like `<b>` and `<tt>` as they are:
+   ```po
+   msgid "Settings"
+   msgstr "Paramètres"
+   ```
+4. Check it for mistakes:
+   ```bash
+   bun run po:check
+   ```
+5. Add your language to the table above and open a pull request
+
+To improve an existing translation, edit its `.po` file and open a pull request.
+
 ## Development
 
 > Check out [DEVELOPMENT.md](./DEVELOPMENT.md)
