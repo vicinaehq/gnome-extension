@@ -50,6 +50,12 @@ Automatically updates contributors in the About page:
 - Updates the credits section with GitHub links
 - Maintains contributor information dynamically
 
+#### `scripts/*-po.sh` - Translations
+Manage the translations in `po/` (needs `gettext`):
+- `bun run po:new fr` creates `po/fr.po` for a new language
+- `bun run po:check` checks every translation for mistakes and shows what is missing
+- `bun run po:update` updates the template and every translation; run it after changing user-visible text
+
 #### `scripts/bump-version.js` - Version Management
 Handles version bumping and releases:
 - Updates `package.json` and `metadata.json` versions

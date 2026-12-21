@@ -35,6 +35,9 @@
     "bump": "bun scripts/bump-version.js bump",
     "release": "bun scripts/bump-version.js release",
     "update-credits": "bun scripts/update-contrib.js",
+    "po:new": "./scripts/new-po.sh",
+    "po:check": "./scripts/check-po.sh",
+    "po:update": "./scripts/update-po.sh",
     "shexli": "shexli $(pwd)/dist"
   }
 }

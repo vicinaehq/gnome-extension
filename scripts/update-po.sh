@@ -5,7 +5,7 @@ set -e
 # ==============================================================================
 # Extracts the translatable strings into po/vicinae@dagimg-dot.pot and merges
 # them into every po/*.po. Run it after changing user-visible text. New
-# languages start from the template: msginit -i po/vicinae@dagimg-dot.pot -l <lang>
+# languages start with scripts/new-po.sh <lang>.
 # ==============================================================================
 
 cd "$(dirname "$0")/.."
