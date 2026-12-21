@@ -83,6 +83,11 @@ export const CREDITS: Credit[] = [
         subtitle: "Contributor",
         github: "maxxxbond",
     },
+    {
+        title: "José María Martín",
+        subtitle: "Contributor",
+        github: "jmmartinf",
+    },
 ];
 
 const LICENSE = `MIT License
